@@ -1,2 +1,579 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><title>JOBMONGZ initializing</title></head><body>JOBMONGZ site is being initialized.</body></html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" id="themeColor" content="#fff7f7">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="JOBMONGZ — 해야 하는데 계속 못하고 있는 일을 실제 프로젝트로 움직이는 외부 프로젝트팀.">
+  <meta property="og:title" content="JOBMONGZ — 그런 일, 잡몽이 합니다.">
+  <meta property="og:description" content="기획부터 실행까지. 미뤄둔 프로젝트를 실제 결과로 움직입니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <title>JOBMONGZ — 그런 일, 잡몽이 합니다.</title>
+  <link rel="preload" as="image" href="assets/intro-yoonmong-custom.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/intro-chaengmong-custom.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/chaengmong-yoonmong.webp" type="image/webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-brand" aria-label="JOBMONGZ">
+    <span class="loader-letter-block block-j">
+      <span class="loader-seat-shadow"></span>
+      <img src="assets/intro-yoonmong-custom.webp" alt="윤몽" class="loader-mascot mascot-j">
+      <span class="loader-jm jm-j">J</span>
+    </span>
+    <span class="loader-rest">OB</span>
+    <span class="loader-letter-block block-m">
+      <span class="loader-seat-shadow"></span>
+      <img src="assets/intro-chaengmong-custom.webp" alt="챙몽" class="loader-mascot mascot-m">
+      <span class="loader-jm jm-m">M</span>
+    </span>
+    <span class="loader-rest">ONGZ</span><span class="loader-dot">.</span>
+  </div>
+    <div class="loader-line"><i></i></div>
+    <small>PROJECT STUDIO · TWO PEOPLE + AI</small>
+  </div>
+  <div class="page-wipe" id="pageWipe"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="scroll-progress"><span></span></div>
+
+  <header class="topbar" id="top">
+    <a class="logo magnetic" href="#top" aria-label="JOBMONGZ Home">
+      JOBMONGZ<span>.</span>
+    </a>
+    <nav class="nav" id="desktopNav">
+      <a href="#story" data-nav-section="story">PROCESS</a>
+      <a href="#how" data-nav-section="how">HOW WE WORK</a>
+      <a href="#services" data-nav-section="services">SERVICE</a>
+      <a href="#archive" data-nav-section="archive">QUEST ARCHIVE</a>
+    </nav>
+    <div class="top-actions">
+      <button class="nav-cta magnetic desktop-cta" data-open-quest>일 던지기 <span>↗</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기"><span></span><span></span></button>
+    </div>
+  </header>
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-head">
+      <div class="logo">JOBMONGZ<span>.</span></div>
+      <button id="menuClose" aria-label="메뉴 닫기">×</button>
+    </div>
+    <nav>
+      <a href="#story">PROCESS <span>01</span></a>
+      <a href="#how">HOW WE WORK <span>02</span></a>
+      <a href="#why">WHY JOBMONGZ <span>03</span></a>
+      <a href="#services">SERVICE <span>04</span></a>
+      <a href="#simulator">QUEST SIMULATOR <span>05</span></a>
+      <a href="#archive">QUEST ARCHIVE <span>06</span></a>
+    </nav>
+    <button class="primary-btn mobile-menu-cta" data-open-quest>일 하나 던져보기 <span>↗</span></button>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="hero-pill"><span class="pulse-dot"></span> 미뤄둔 일을 끝내는 외부 프로젝트팀</div>
+        <h1>
+          <span id="heroLine1">해야 하는데,</span><br>
+          <span id="heroLine2">계속 못하고 있는</span><br>
+          <span class="marker" id="heroLine3">일이 있나요?</span>
+        </h1>
+        <p class="hero-lead">
+          <b id="heroSubStrong">그런 일, 잡몽이 합니다.</b><br>
+          아이디어나 보고서만 남기지 않습니다. 문제를 듣고, 조사하고, 만들고,
+          실제로 실행해본 결과까지 가져갑니다.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-btn magnetic" data-open-quest data-track="hero_cta">일 하나 던져보기 <span>↗</span></button>
+          <a class="secondary-btn magnetic" href="#services" data-track="hero_service">서비스 보기</a>
+        </div>
+        <div class="hero-reassurance">
+          <span>첫 대화는 30분</span><i></i>
+          <span>정리되지 않아도 OK</span><i></i>
+          <span>맞는 실행범위부터 정리</span>
+        </div>
+
+        <div class="quest-chips">
+          <button data-hero-quest="AI 업무자동화">#AI업무자동화</button>
+          <button data-hero-quest="신규사업 검증">#신규사업</button>
+          <button data-hero-quest="온라인 판매 테스트">#판매테스트</button>
+          <button data-hero-quest="홈페이지 개선">#웹개선</button>
+        </div>
+
+        <div class="hero-mini">
+          <span>2 CORE + AI</span>
+          <i></i>
+          <span>ONE QUEST AT A TIME</span>
+          <i></i>
+          <span>BUSAN → ANYWHERE</span>
+        </div>
+      </div>
+
+      <div class="hero-stage" id="heroStage">
+        <div class="ambient ambient-a"></div>
+        <div class="ambient ambient-b"></div>
+        <div class="hero-gridlines"></div>
+        <div class="hero-circle circle-a"></div>
+        <div class="hero-circle circle-b"></div>
+        <div class="hero-corner-copy">PROJECT STUDIO · BUSAN · 2026</div>
+        <div class="hero-image-wrap">
+          <img src="assets/chaengmong-yoonmong.webp" alt="잡몽의 챙몽과 윤몽이 사무실에서 프로젝트를 진행하는 모습" fetchpriority="high" decoding="async">
+          <div class="hero-vignette"></div>
+        </div>
+
+        <div class="float-card project-card parallax-card" data-depth="1.2">
+          <div class="card-kicker">CURRENT QUEST</div>
+          <div class="project-title">브랜드 리뉴얼 v2.0</div>
+          <div class="progress-row"><span>68%</span><span>D-09</span></div>
+          <div class="progress-track"><i style="width:68%"></i></div>
+          <div class="avatar-row">
+            <span class="mini-avatar">챙</span><span class="mini-avatar">윤</span><span class="mini-avatar ai">AI</span>
+            <b>진행 중</b>
+          </div>
+        </div>
+
+        <div class="float-card principle-card parallax-card" data-depth=".75">
+          <div class="card-kicker">HOW WE MOVE</div>
+          <strong>DO → TEST → NEXT</strong>
+          <p>보고서를 만들기 위해 일하지 않습니다.<br>해본 결과를 다음 판단으로 연결합니다.</p>
+        </div>
+
+        <div class="mascot-bubble mascot-chaeng" data-mascot="chaeng">
+          <img src="assets/chaengmong.webp" alt="챙몽" loading="lazy" decoding="async">
+          <div><b>챙몽</b><span>문제를 벌리고 있어요.</span></div>
+        </div>
+        <div class="mascot-bubble mascot-yoon" data-mascot="yoon">
+          <img src="assets/yoonmong.webp" alt="윤몽" loading="lazy" decoding="async">
+          <div><b>윤몽</b><span>끝낼 방법을 만들고 있어요.</span></div>
+        </div>
+
+        <div class="floating-status">
+          <span class="status-orb"></span>
+          2 PEOPLE + AI · WORKING
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-strip reveal">
+      <div class="signal-item"><span>CORE TEAM</span><b>2 + AI</b><small>기획·실행·자동화</small></div>
+      <div class="signal-item"><span>SIGNATURE</span><b>30 DAY</b><small>하나의 미뤄둔 프로젝트</small></div>
+      <div class="signal-item"><span>METHOD</span><b>5 STEPS</b><small>듣기 → 실행 → 결과</small></div>
+      <div class="signal-item"><span>SCOPE RULE</span><b>1 QUEST</b><small>한 번에 핵심 프로젝트 하나</small></div>
+    </section>
+
+
+    <section class="story-section" id="story"><div class="ghost-word">PROCESS</div>
+      <div class="story-head reveal">
+        <span class="section-kicker">FROM STUCK TO DONE</span>
+        <h2>미뤄둔 일이<br><span>프로젝트가 되는 과정.</span></h2>
+        <p>스크롤해보세요. 하나의 일이 잡몽 안에서 어떻게 움직이는지 보여드립니다.</p>
+      </div>
+
+      <div class="story-shell">
+        <div class="story-sticky">
+          <div class="story-rail">
+            <div class="story-progress"><i id="storyProgress"></i></div>
+            <div class="story-node active" data-story-node="0"><b>01</b><span>일이 들어왔어요</span></div>
+            <div class="story-node" data-story-node="1"><b>02</b><span>정리하고 있어요</span></div>
+            <div class="story-node" data-story-node="2"><b>03</b><span>만들고 있어요</span></div>
+            <div class="story-node" data-story-node="3"><b>04</b><span>해보고 있어요</span></div>
+            <div class="story-node" data-story-node="4"><b>05</b><span>다음이 보여요</span></div>
+          </div>
+
+          <div class="story-canvas">
+            <div class="story-office">
+              <div class="office-top">
+                <span>JOBMONG PROJECT GARAGE</span>
+                <b class="working-status"><i></i><span id="storyStatus">잡몽 작업중</span></b>
+              </div>
+              <svg class="story-route" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M120 110 C245 55 325 160 430 145 S595 92 690 170 S820 282 865 392" />
+              </svg>
+
+              <div class="story-stations" aria-hidden="true">
+                <span class="station station-0">들어옴</span>
+                <span class="station station-1">정리</span>
+                <span class="station station-2">만들기</span>
+                <span class="station station-3">해보기</span>
+                <span class="station station-4">다음</span>
+              </div>
+
+              <div class="story-workbench">
+                <div class="story-person cat-person"><img src="assets/chaengmong.webp" alt="챙몽" loading="lazy" decoding="async"></div>
+                <div class="story-laptop">
+                  <div class="screen-bar"></div>
+                  <div class="screen-line w80"></div>
+                  <div class="screen-line w55"></div>
+                  <div class="screen-grid"><i></i><i></i><i></i></div>
+                </div>
+                <div class="story-person capy-person"><img src="assets/yoonmong.webp" alt="윤몽" loading="lazy" decoding="async"></div>
+              </div>
+
+              <div class="moving-note stage-0" id="movingNote" aria-live="polite">
+                <div class="note-tape"></div>
+                <span id="noteEyebrow">해야 하는데…</span>
+                <strong id="noteTitle">AI를 회사에 한번 써보고 싶어요.</strong>
+                <small id="noteSmall">아직 정리되지 않은 미뤄둔 일</small>
+                <i class="note-arrow">→</i>
+              </div>
+            </div>
+
+            <div class="story-side">
+              <div class="story-card active" data-story-card="0">
+                <span>01 · 일이 하나 들어왔어요.</span>
+                <h3>“이거 해야 하는데…”<br>그 정도면 충분해요.</h3>
+                <p>완벽하게 정리된 기획서가 없어도 됩니다. 막혀 있는 일 그대로 가져오면 됩니다.</p>
+              </div>
+              <div class="story-card" data-story-card="1">
+                <span>02 · 뭘 해야 할지 정리합니다.</span>
+                <h3>왜 못했는지부터<br>같이 풀어봅니다.</h3>
+                <p>누가 필요한지, 무엇이 막혔는지, 한 달 뒤 어디까지 가면 좋은지 먼저 정합니다.</p>
+              </div>
+              <div class="story-card" data-story-card="2">
+                <span>03 · 찾고, 만들기 시작합니다.</span>
+                <h3>말로만 정리하지 않고<br>실제 형태로 만듭니다.</h3>
+                <p>시장과 사례를 찾고, 필요한 문서·화면·프로토타입을 눈에 보이게 만듭니다.</p>
+              </div>
+              <div class="story-card" data-story-card="3">
+                <span>04 · 실제로 한번 해봅니다.</span>
+                <h3>만든 걸 들고<br>현장으로 나갑니다.</h3>
+                <p>내부 검토에서 멈추지 않습니다. 가능한 범위에서 고객·사용자·현장의 반응을 확인합니다.</p>
+              </div>
+              <div class="story-card" data-story-card="4">
+                <span>05 · 여기까지 해봤어요.</span>
+                <h3>그래서, 다음은<br>이렇게 하면 됩니다.</h3>
+                <p>작동한 것, 안 된 것, 다시 해볼 것을 정리합니다. 다음 의사결정을 할 수 있는 상태로 끝냅니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-spacers">
+          <div data-story-step="0"></div>
+          <div data-story-step="1"></div>
+          <div data-story-step="2"></div>
+          <div data-story-step="3"></div>
+          <div data-story-step="4"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how"><div class="ghost-word">METHOD</div>
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">HOW WE WORK</span>
+          <h2>아이디어보다 중요한 건,<br><span>끝까지 움직이는 것.</span></h2>
+        </div>
+        <p>잡몽은 “뭘 만들까요?”보다 “한 달 뒤 어디까지 가면 성공일까요?”를 먼저 묻습니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step-card tilt reveal">
+          <span class="step-num">01</span>
+          <div class="step-icon">◌</div>
+          <h3>듣습니다.</h3>
+          <p>왜 계속 미뤄졌는지, 실제 막힌 지점부터 찾습니다.</p>
+        </article>
+        <article class="step-card tilt reveal">
+          <span class="step-num">02</span>
+          <div class="step-icon">⌁</div>
+          <h3>뒤집니다.</h3>
+          <p>시장·고객·경쟁·사례를 빠르게 조사하고 가설을 세웁니다.</p>
+        </article>
+        <article class="step-card tilt reveal">
+          <span class="step-num">03</span>
+          <div class="step-icon">□</div>
+          <h3>만듭니다.</h3>
+          <p>문서, 페이지, 프로토타입, 세일즈 소재를 실제 형태로 만듭니다.</p>
+        </article>
+        <article class="step-card tilt reveal">
+          <span class="step-num">04</span>
+          <div class="step-icon">↗</div>
+          <h3>해봅니다.</h3>
+          <p>내부 검토에서 끝내지 않고 실제 고객과 현장에 던져봅니다.</p>
+        </article>
+        <article class="step-card tilt reveal">
+          <span class="step-num">05</span>
+          <div class="step-icon">✓</div>
+          <h3>끝냅니다.</h3>
+          <p>결과와 다음 액션을 정리해 프로젝트가 멈추지 않게 합니다.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section why-section" id="why">
+      <div class="ghost-word">WHY</div>
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">WHY JOBMONGZ</span>
+          <h2>작은 팀이라서,<br><span>오히려 끝까지 직접 합니다.</span></h2>
+        </div>
+        <p>잡몽은 영업, 기획, 실행이 서로 다른 사람에게 넘어가는 구조가 아닙니다. 처음 들은 사람이 끝나는 장면까지 같이 봅니다.</p>
+      </div>
+
+      <div class="trust-grid">
+        <article class="trust-card reveal">
+          <div class="trust-num">01</div>
+          <span class="trust-label">2 PEOPLE + AI</span>
+          <h3>기획하는 사람과<br>실행하는 사람이 같이 움직입니다.</h3>
+          <p>문제를 정의하고 방향을 잡는 역할, 실제 결과물을 만들고 운영하는 역할이 한 팀에서 바로 연결됩니다.</p>
+          <div class="trust-tags"><span>기획</span><span>실행</span><span>AI 활용</span></div>
+        </article>
+
+        <article class="trust-card reveal">
+          <div class="trust-num">02</div>
+          <span class="trust-label">NO HAND-OFF</span>
+          <h3>영업한 사람과<br>일하는 사람이 다르지 않습니다.</h3>
+          <p>중간 전달 과정에서 맥락이 사라지지 않도록, 처음 대화한 팀이 프로젝트 의사결정과 실행을 계속 이어갑니다.</p>
+          <div class="trust-tags"><span>직접 소통</span><span>빠른 판단</span><span>맥락 유지</span></div>
+        </article>
+
+        <article class="trust-card reveal">
+          <div class="trust-num">03</div>
+          <span class="trust-label">DO, THEN REPORT</span>
+          <h3>보고서를 위해 일하지 않고,<br>해본 결과를 기록합니다.</h3>
+          <p>조사와 기획에서 끝내지 않고 가능한 범위까지 직접 실행한 뒤, 무엇이 됐고 안 됐는지를 다음 액션으로 남깁니다.</p>
+          <div class="trust-tags"><span>실행 우선</span><span>검증</span><span>다음 액션</span></div>
+        </article>
+      </div>
+
+      <div class="trust-bottom reveal">
+        <b>잡몽의 기준</b>
+        <span>“한 달 뒤 어디까지 되면 성공인가요?”</span>
+        <p>프로젝트를 시작할 때 가장 먼저 묻는 질문입니다.</p>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services"><div class="ghost-word">SERVICE</div>
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">WHAT WE SELL</span>
+          <h2>일을 시키는 회사가 아니라,<br><span>일을 끝내주는 회사.</span></h2>
+        </div>
+        <p>두 상품 모두 “보고서”가 아니라 합의한 범위의 실제 실행을 중심으로 설계합니다.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card dark tilt reveal">
+          <div class="service-top">
+            <span>JOBMONG PARTNER</span>
+            <span class="service-index">01</span>
+          </div>
+          <div class="fit-pill">계속 생기는 일을 맡기고 싶다면</div>
+          <h3>외부 프로젝트팀</h3>
+          <p>기획팀을 채용하긴 부담스럽지만 계속 처리해야 할 프로젝트가 있는 회사를 위한 월 단위 실행팀.</p>
+          <div class="service-fit">
+            <b>이럴 때 맞습니다.</b>
+            <span>대표가 직접 챙기던 일이 계속 밀릴 때</span>
+            <span>기획·조사·실행을 연결할 담당자가 없을 때</span>
+          </div>
+          <ul>
+            <li>한 번에 핵심 프로젝트 1개</li>
+            <li>월 소규모 기획/조사/제작 2건</li>
+            <li>정기 미팅 + 프로젝트 관리</li>
+          </ul>
+          <div class="service-bottom">
+            <strong><span id="partnerPrice">월 150만원</span> <small>+ VAT</small></strong>
+            <button class="service-text-cta magnetic" data-open-quest data-service="partner" data-track="service_partner">PARTNER 상담하기 <span>↗</span></button>
+          </div>
+        </article>
+
+        <article class="service-card lime-card tilt reveal">
+          <div class="service-top">
+            <span>30DAY PROJECT</span>
+            <span class="service-index">02</span>
+          </div>
+          <div class="fit-pill light">딱 하나를 이번에 끝내고 싶다면</div>
+          <h3>미뤄둔 일 하나, 30일</h3>
+          <p>AI 도입, 신규사업, 판매검증, 웹 개선처럼 오래 미뤄둔 하나의 프로젝트를 실제 실행·검증까지 가져갑니다.</p>
+          <div class="service-fit light-fit">
+            <b>이럴 때 맞습니다.</b>
+            <span>몇 달째 미뤄둔 프로젝트가 하나 있을 때</span>
+            <span>시장·고객 반응까지 짧게 확인하고 싶을 때</span>
+          </div>
+          <div class="week-row">
+            <span>W1 정의</span><span>W2 조사</span><span>W3 실행</span><span>W4 검증</span>
+          </div>
+          <div class="service-bottom">
+            <strong><span id="projectPrice">300만원부터</span> <small>+ VAT</small></strong>
+            <button class="service-text-cta blue magnetic" data-open-quest data-service="30day" data-track="service_30day">30DAY로 시작하기 <span>↗</span></button>
+          </div>
+        </article>
+      </div>
+
+      <div class="service-choice reveal">
+        <div><span>계속 생기는 프로젝트</span><b>JOBMONG PARTNER →</b></div>
+        <i></i>
+        <div><span>미뤄둔 일 하나</span><b>30DAY PROJECT →</b></div>
+      </div>
+    </section>
+
+
+    <section class="section simulator-section" id="simulator"><div class="ghost-word">QUEST</div>
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">QUEST SIMULATOR</span>
+          <h2>내가 미루고 있는 일은<br><span>어떤 프로젝트가 될까?</span></h2>
+        </div>
+        <p>하나를 눌러보세요. 잡몽이 어떤 방식으로 접근하는지 바로 보여드립니다.</p>
+      </div>
+
+      <div class="simulator reveal">
+        <div class="sim-left">
+          <span class="sim-label">미뤄둔 일을 선택하세요.</span>
+          <div class="sim-options">
+            <button class="active" data-sim="ai"><span>01</span> 반복업무에 AI를 써보고 싶다</button>
+            <button data-sim="new"><span>02</span> 신규사업 아이디어를 검증하고 싶다</button>
+            <button data-sim="sales"><span>03</span> 제품을 온라인에서 실제로 팔아보고 싶다</button>
+            <button data-sim="web"><span>04</span> 홈페이지에서 문의가 들어오게 만들고 싶다</button>
+            <button data-sim="ir"><span>05</span> 지원사업·IR 자료를 제대로 만들고 싶다</button>
+          </div>
+        </div>
+        <div class="sim-right">
+          <div class="sim-badge" id="simBadge">30DAY PROJECT</div>
+          <h3 id="simTitle">AI 업무자동화 30DAY</h3>
+          <p id="simDesc">반복업무를 찾아 실제로 작동하는 AI Workflow를 한 개 이상 만들어 내부에서 테스트합니다.</p>
+
+          <div class="sim-flow" id="simFlow">
+            <div><b>W1</b><span>업무흐름 파악</span></div>
+            <div><b>W2</b><span>자동화 후보선정</span></div>
+            <div><b>W3</b><span>Prototype</span></div>
+            <div><b>W4</b><span>실사용 테스트</span></div>
+          </div>
+
+          <div class="sim-result">
+            <div>
+              <span>DONE WHEN</span>
+              <strong id="simDone">담당자가 실제로 써볼 수 있는 자동화 Workflow가 작동</strong>
+            </div>
+            <div>
+              <span>예상 시작가격</span>
+              <strong id="simPrice">300만원부터 + VAT</strong>
+            </div>
+          </div>
+          <button class="primary-btn sim-cta magnetic" data-open-quest>이 QUEST 던져보기 <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section archive-section" id="archive"><div class="ghost-word">ARCHIVE</div>
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">QUEST ARCHIVE</span>
+          <h2>잡몽이 다루는<br><span>프로젝트의 모양.</span></h2>
+        </div>
+        <p>지금은 서비스 이해를 위한 SAMPLE입니다. 실제 프로젝트가 쌓이면 <b>문제 → 우리가 한 일 → 결과 → 다음 액션</b> 구조로 기록합니다.</p>
+      </div>
+
+      <div class="archive-track">
+        <article class="archive-card reveal">
+          <div class="archive-visual visual-a">
+            <span class="sample">#SAMPLE</span>
+            <div class="fake-window">
+              <div class="fake-bar"></div><div class="fake-row"></div><div class="fake-row short"></div>
+            </div>
+          </div>
+          <div class="archive-body"><span>AI · AUTOMATION</span><h3>반복업무 AI Workflow</h3><p>업무흐름 파악 → 자동화 후보 → Prototype → 내부 테스트</p></div>
+        </article>
+        <article class="archive-card reveal">
+          <div class="archive-visual visual-b">
+            <span class="sample">#SAMPLE</span>
+            <div class="paper-stack"><i></i><i></i><i></i></div>
+          </div>
+          <div class="archive-body"><span>NEW BUSINESS</span><h3>신규사업 MVP 검증</h3><p>시장·고객 → BM → 제안페이지 → 첫 반응 수집</p></div>
+        </article>
+        <article class="archive-card reveal">
+          <div class="archive-visual visual-c">
+            <span class="sample">#SAMPLE</span>
+            <div class="grid-ui"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="archive-body"><span>SALES TEST</span><h3>온라인 판매 테스트</h3><p>상품·가격 → 판매페이지 → 채널 오픈 → 고객 반응</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-cta reveal">
+      <div class="cta-character">
+        <div class="mini-face cat">C</div>
+        <div class="mini-face capy">Y</div>
+      </div>
+      <div class="cta-copy">
+        <span>ONE LAST QUESTION</span>
+        <h2>그래서, 뭘 계속 미루고 있나요?</h2>
+        <p>정확하게 정리돼 있지 않아도 됩니다. 구체적으로 만드는 것부터 잡몽의 일입니다.</p>
+      </div>
+      <button class="primary-btn big magnetic" data-open-quest>일 하나 던져보기 <span>↗</span></button>
+    </section>
+  </main>
+
+  <div class="mobile-bottom-cta">
+    <div><b>미뤄둔 일 있나요?</b><span>잡몽에게 바로 던져보세요.</span></div>
+    <button data-open-quest>일 던지기 ↗</button>
+  </div>
+
+  <footer>
+    <div class="logo">JOBMONGZ<span>.</span></div>
+    <p>그런 일, 잡몽이 합니다.</p>
+    <div class="footer-links"><a href="privacy.html">개인정보 처리안내</a><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <dialog class="quest-modal" id="questModal">
+    <form class="quest-form" id="questForm" method="dialog">
+      <button type="button" class="modal-close" data-close-quest>×</button>
+      <div class="modal-step">
+        <span class="section-kicker">THROW A QUEST</span>
+        <h2>뭘 계속 미루고 있나요?</h2>
+        <p>완벽하게 정리하지 않아도 됩니다. 지금 막혀 있는 일 그대로 적어주세요.</p>
+        <div class="interview-note">
+          <span class="interview-icon">30</span>
+          <div>
+            <b>첫 단계는 30분 ‘미뤄둔 일 인터뷰’입니다.</b>
+            <p>바로 계약을 정하는 시간이 아니라, 지금 막힌 일과 한 달 뒤 원하는 상태를 먼저 정리합니다.</p>
+          </div>
+        </div>
+
+        <label>미뤄둔 일
+          <textarea id="job" required placeholder="예: 우리 회사 반복업무에 AI를 적용하고 싶은데 어디서부터 해야 할지 모르겠습니다."></textarea>
+        </label>
+
+        <div class="quick-tags">
+          <button type="button" data-fill="AI 업무자동화를 실제로 테스트해보고 싶어요.">AI 자동화</button>
+          <button type="button" data-fill="신규사업 아이디어가 있는데 시장에서 검증해보고 싶어요.">신규사업</button>
+          <button type="button" data-fill="제품을 온라인에서 실제로 팔아보고 반응을 확인하고 싶어요.">판매 테스트</button>
+          <button type="button" data-fill="회사 홈페이지를 고객 문의가 생기도록 다시 만들고 싶어요.">웹 개선</button>
+        </div>
+
+        <div class="two-col">
+          <label>이름 / 회사명<input id="name" required autocomplete="organization" placeholder="홍길동 / ABC Corp."></label>
+          <label>연락처 / 이메일<input id="contact" required autocomplete="email" placeholder="010-0000-0000 / email@company.com"></label>
+        </div>
+
+        <label class="hp-field" aria-hidden="true">웹사이트
+          <input id="website" tabindex="-1" autocomplete="off">
+        </label>
+
+        <label class="privacy-check">
+          <input id="privacyConsent" type="checkbox" required>
+          <span><b>개인정보 수집·이용에 동의합니다.</b><small>수집항목: 이름/회사명, 연락처, 문의내용 · 이용목적: 문의 확인 및 프로젝트 상담 · 보유기간: 수집일로부터 1년 후 파기(관계 법령상 보존 필요 시 해당 기간) · 동의를 거부할 수 있으나 거부 시 문의 제출이 어렵습니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></small></span>
+        </label>
+
+        <button class="submit-btn" type="submit" data-track="quest_submit">잡몽에게 던지기 <span>↗</span></button>
+        <div class="submit-state" id="submitState" role="status" aria-live="polite">보내주시면 잡몽이 직접 확인합니다.</div>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast">
+    <b>잘 받았어요.</b>
+    <span>잡몽이 내용을 보고 다음 이야기를 준비할게요.</span>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

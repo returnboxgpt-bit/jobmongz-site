@@ -1,0 +1,19 @@
+﻿JOBMONGZ GitHub Upload Ready
+
+1) 이 ZIP을 완전히 압축 해제
+2) GitHub > returnboxgpt-bit/jobmongz-site > Add file > Upload files
+3) 압축 해제한 폴더 안의 모든 파일 + assets 폴더를 한 번에 드래그
+4) Commit directly to main > Commit changes
+
+업로드 대상:
+index.html
+styles.css
+script.js
+content.js
+privacy.html
+404.html
+robots.txt
+sitemap.xml
+favicon.svg
+vercel.json
+assets/
