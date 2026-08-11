@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://jobmongz.co/sitemap.xml
+Disallow: /
